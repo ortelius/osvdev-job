@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   osvdev-job:
   - apiVersion: v2
+    appVersion: 12.0.245
+    created: "2026-12-29T22:20:33.205827479Z"
+    description: osv.dev arangodb loader
+    digest: c26e934a23261c7b45a6f645267d49f41bbaedd3e4e6201bf800fd58f136ef77
+    icon: https://ortelius.github.io/parent-charts/ortelius.svg
+    name: osvdev-job
+    type: application
+    urls:
+    - https://github.com/ortelius/osvdev-job/releases/download/v12.0.245/osvdev-job-12.0.245.tgz
+    version: 12.0.245
+  - apiVersion: v2
     appVersion: 12.0.244
     created: "2026-12-29T22:01:33.277513082Z"
     description: osv.dev arangodb loader
@@ -298,4 +309,4 @@ entries:
     urls:
     - https://github.com/ortelius/osvdev-job/releases/download/v12.0.217/osvdev-job-12.0.217.tgz
     version: 12.0.217
-generated: "2026-12-29T22:01:33.277159644Z"
+generated: "2026-12-29T22:20:33.205422337Z"
